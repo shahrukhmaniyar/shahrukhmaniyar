@@ -4,7 +4,7 @@
 
 - Portfolio: [shahrukhmaniyar.com](https://shahrukhmaniyar.com)
 - Selected Projects: [shahrukhmaniyar.com/work](https://shahrukhmaniyar.com/work)
-- LinkedIn: [linkedin.com/in/shahrukh-maniyar](https://www.linkedin.com/in/shahrukh-maniyar)
+- LinkedIn: [linkedin.com/in/shahrukh-maniyar](https://www.linkedin.com/in/shahrukhmaniyar)
 - Behance: [behance.net/shahrukhmaniyar](https://www.behance.net/shahrukhmaniyar)
 - Dribbble: [dribbble.com/Shahrukhmaniyar](https://dribbble.com/Shahrukhmaniyar)
 - Email: [maniarshahrukh@gmail.com](mailto:maniarshahrukh@gmail.com)
