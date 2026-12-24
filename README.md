@@ -18,7 +18,7 @@
 
 ### Selected Work
 
-- **[Arcadune](https://shahrukhmaniyar.com/arcadune)** - Open-source Android retro gaming app designed and solo-built across 20 releases for 35 classic consoles ([GitHub repo](https://github.com/shahrukhmaniyar/Arcadune), [Website](https://arcadune.github.io/)).
+- **[Arcadune](https://shahrukhmaniyar.com/arcadune)** - Open-source Android retro gaming app designed and solo-built across 21 releases (v1.2.0) for 35 classic consoles ([GitHub repo](https://github.com/shahrukhmaniyar/Arcadune), [Website](https://arcadune.github.io/)).
 - **[Brand, Campaign & Art Direction](https://shahrukhmaniyar.com/brand-and-campaigns)** - Visual identity, print, outdoor, and social campaigns for Mumbai Climate Week, Bihar Tourism, Ajmera Realty, Jupiter International, Manipal Hospitals, HPCL, IndianOil, and more.
 - **[The Legacy Custodians](https://shahrukhmaniyar.com/legacy-custodians)** - Website design and art direction for a private family wealth firm.
 - **[Concept India](https://shahrukhmaniyar.com/concept)** - Visual direction and agency website across work, leadership, and 18 city offices.
