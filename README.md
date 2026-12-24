@@ -9,6 +9,8 @@
 - Dribbble: [dribbble.com/Shahrukhmaniyar](https://dribbble.com/Shahrukhmaniyar)
 - Contra: [contra.com/shahrukhmaniyar](https://contra.com/shahrukhmaniyar)
 - Medium: [medium.com/@shahrukh-maniyar](https://medium.com/@shahrukh-maniyar)
+- Peerlist: [peerlist.io/shahrukhmaniyar](https://peerlist.io/shahrukhmaniyar)
+- Dev.to: [dev.to/shahrukhmaniyar](https://dev.to/shahrukhmaniyar)
 - Wellfound: [wellfound.com/u/shahrukhmaniyar](https://wellfound.com/u/shahrukhmaniyar)
 - Email: [maniarshahrukh@gmail.com](mailto:maniarshahrukh@gmail.com)
 
